@@ -1,0 +1,1 @@
+{"homing_offset": [-2072, 3059, -1043, -2125, 2035, -2066], "drive_mode": [0, 1, 0, 0, 1, 0], "start_pos": [2025, 3078, 1079, 2023, 1934, 2049], "end_pos": [3096, -2035, 2067, 3149, -1011, 3090], "calib_mode": ["DEGREE", "DEGREE", "DEGREE", "DEGREE", "DEGREE", "LINEAR"], "motor_names": ["shoulder_pan", "shoulder_lift", "elbow_flex", "wrist_flex", "wrist_roll", "gripper"]}
